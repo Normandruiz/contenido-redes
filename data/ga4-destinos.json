@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:55:53.997818+00:00",
+  "generated_at": "2026-12-13T01:37:23.804598+00:00",
   "period_days": 90,
   "property_id": "528481749",
   "is_mock": false,
@@ -13,55 +13,55 @@
   "destinos": [
     {
       "slug": "rio-de-janeiro",
-      "pageviews": 134,
-      "avg_engagement_time_seconds": 5.1,
-      "engagement_rate": 0.695,
-      "score_pre_rotation": 0.465,
+      "pageviews": 139,
+      "avg_engagement_time_seconds": 4.9,
+      "engagement_rate": 0.668,
+      "score_pre_rotation": 0.461,
       "rotation_penalty": 0,
-      "score": 0.62
+      "score": 0.61
     },
     {
       "slug": "madrid",
       "pageviews": 6,
       "avg_engagement_time_seconds": 163.8,
       "engagement_rate": 0.333,
-      "score_pre_rotation": 0.416,
+      "score_pre_rotation": 0.415,
       "rotation_penalty": 0,
       "score": 0.57
     },
     {
       "slug": "cancun",
-      "pageviews": 15,
-      "avg_engagement_time_seconds": 59.6,
-      "engagement_rate": 0.856,
-      "score_pre_rotation": 0.295,
+      "pageviews": 13,
+      "avg_engagement_time_seconds": 68.8,
+      "engagement_rate": 0.846,
+      "score_pre_rotation": 0.307,
       "rotation_penalty": 0,
-      "score": 0.44
+      "score": 0.46
     },
     {
       "slug": "barcelona",
       "pageviews": 62,
       "avg_engagement_time_seconds": 3.9,
       "engagement_rate": 0.717,
-      "score_pre_rotation": 0.278,
+      "score_pre_rotation": 0.272,
       "rotation_penalty": 0,
-      "score": 0.43
+      "score": 0.42
     },
     {
       "slug": "miami",
-      "pageviews": 23,
-      "avg_engagement_time_seconds": 12.6,
-      "engagement_rate": 0.765,
-      "score_pre_rotation": 0.202,
+      "pageviews": 24,
+      "avg_engagement_time_seconds": 12.2,
+      "engagement_rate": 0.736,
+      "score_pre_rotation": 0.197,
       "rotation_penalty": 0,
       "score": 0.35
     },
     {
       "slug": "roma",
-      "pageviews": 13,
-      "avg_engagement_time_seconds": 22.6,
-      "engagement_rate": 0.728,
-      "score_pre_rotation": 0.191,
+      "pageviews": 9,
+      "avg_engagement_time_seconds": 29.8,
+      "engagement_rate": 0.667,
+      "score_pre_rotation": 0.186,
       "rotation_penalty": 0,
       "score": 0.34
     },
@@ -70,7 +70,7 @@
       "pageviews": 8,
       "avg_engagement_time_seconds": 26.6,
       "engagement_rate": 0.5,
-      "score_pre_rotation": 0.153,
+      "score_pre_rotation": 0.152,
       "rotation_penalty": 0,
       "score": 0.3
     },
@@ -79,7 +79,7 @@
       "pageviews": 5,
       "avg_engagement_time_seconds": 23.8,
       "engagement_rate": 0.6,
-      "score_pre_rotation": 0.154,
+      "score_pre_rotation": 0.153,
       "rotation_penalty": 0,
       "score": 0.3
     },
@@ -97,7 +97,7 @@
       "pageviews": 7,
       "avg_engagement_time_seconds": 20.3,
       "engagement_rate": 0.5,
-      "score_pre_rotation": 0.137,
+      "score_pre_rotation": 0.136,
       "rotation_penalty": 0,
       "score": 0.29
     },
@@ -106,7 +106,7 @@
       "pageviews": 4,
       "avg_engagement_time_seconds": 24.0,
       "engagement_rate": 0.5,
-      "score_pre_rotation": 0.137,
+      "score_pre_rotation": 0.136,
       "rotation_penalty": 0,
       "score": 0.29
     },
@@ -115,7 +115,7 @@
       "pageviews": 10,
       "avg_engagement_time_seconds": 11.6,
       "engagement_rate": 0.56,
-      "score_pre_rotation": 0.135,
+      "score_pre_rotation": 0.134,
       "rotation_penalty": 0,
       "score": 0.28
     },
@@ -151,16 +151,7 @@
       "pageviews": 11,
       "avg_engagement_time_seconds": 7.6,
       "engagement_rate": 0.28,
-      "score_pre_rotation": 0.087,
-      "rotation_penalty": 0,
-      "score": 0.24
-    },
-    {
-      "slug": "ciudad-del-cabo",
-      "pageviews": 6,
-      "avg_engagement_time_seconds": 9.8,
-      "engagement_rate": 0.333,
-      "score_pre_rotation": 0.087,
+      "score_pre_rotation": 0.086,
       "rotation_penalty": 0,
       "score": 0.24
     },
@@ -169,9 +160,18 @@
       "pageviews": 4,
       "avg_engagement_time_seconds": 2.0,
       "engagement_rate": 0.5,
-      "score_pre_rotation": 0.09,
+      "score_pre_rotation": 0.089,
       "rotation_penalty": 0,
       "score": 0.24
+    },
+    {
+      "slug": "ciudad-del-cabo",
+      "pageviews": 6,
+      "avg_engagement_time_seconds": 7.8,
+      "engagement_rate": 0.333,
+      "score_pre_rotation": 0.082,
+      "rotation_penalty": 0,
+      "score": 0.23
     },
     {
       "slug": "la-habana",
@@ -205,7 +205,7 @@
       "pageviews": 3,
       "avg_engagement_time_seconds": 10.7,
       "engagement_rate": 0.333,
-      "score_pre_rotation": 0.081,
+      "score_pre_rotation": 0.08,
       "rotation_penalty": 0,
       "score": 0.23
     },
@@ -214,7 +214,7 @@
       "pageviews": 3,
       "avg_engagement_time_seconds": 3.7,
       "engagement_rate": 0.333,
-      "score_pre_rotation": 0.066,
+      "score_pre_rotation": 0.065,
       "rotation_penalty": 0,
       "score": 0.22
     },
@@ -268,7 +268,7 @@
       "pageviews": 5,
       "avg_engagement_time_seconds": 3.2,
       "engagement_rate": 0.2,
-      "score_pre_rotation": 0.05,
+      "score_pre_rotation": 0.049,
       "rotation_penalty": 0,
       "score": 0.2
     },
@@ -277,7 +277,7 @@
       "pageviews": 4,
       "avg_engagement_time_seconds": 3.2,
       "engagement_rate": 0.25,
-      "score_pre_rotation": 0.055,
+      "score_pre_rotation": 0.054,
       "rotation_penalty": 0,
       "score": 0.2
     },
@@ -295,7 +295,7 @@
       "pageviews": 3,
       "avg_engagement_time_seconds": 3.7,
       "engagement_rate": 0.0,
-      "score_pre_rotation": 0.016,
+      "score_pre_rotation": 0.015,
       "rotation_penalty": 0,
       "score": 0.17
     },
@@ -304,7 +304,7 @@
       "pageviews": 3,
       "avg_engagement_time_seconds": 2.3,
       "engagement_rate": 0.0,
-      "score_pre_rotation": 0.013,
+      "score_pre_rotation": 0.012,
       "rotation_penalty": 0,
       "score": 0.16
     },
@@ -323,24 +323,24 @@
     "sparkline_days": 30,
     "kpis": {
       "pageviews": {
-        "actual": 14462,
-        "anterior": 7275,
-        "delta_pct": 98.8
+        "actual": 14105,
+        "anterior": 8139,
+        "delta_pct": 73.3
       },
       "sessions": {
-        "actual": 8261,
-        "anterior": 4964,
-        "delta_pct": 66.4
+        "actual": 8085,
+        "anterior": 5508,
+        "delta_pct": 46.8
       },
       "avg_engagement_time": {
-        "actual": 9.1,
-        "anterior": 14.2,
-        "delta_pct": -36.0
+        "actual": 9.3,
+        "anterior": 13.3,
+        "delta_pct": -29.9
       },
       "engagement_rate": {
-        "actual": 0.481,
-        "anterior": 0.495,
-        "delta_pct": -2.9
+        "actual": 0.48,
+        "anterior": 0.483,
+        "delta_pct": -0.6
       },
       "conversions": {
         "actual": 1,
@@ -350,7 +350,6 @@
     },
     "sparkline": {
       "fechas": [
-        "2026-11-12",
         "2026-11-13",
         "2026-11-14",
         "2026-11-15",
@@ -379,10 +378,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
       "pageviews": [
-        84,
         81,
         111,
         184,
@@ -411,10 +410,10 @@
         719,
         1150,
         3039,
-        604
+        759,
+        463
       ],
       "sessions": [
-        73,
         66,
         85,
         138,
@@ -443,7 +442,8 @@
         510,
         602,
         1122,
-        414
+        520,
+        347
       ]
     },
     "trending_up": [
@@ -456,10 +456,10 @@
       },
       {
         "slug": "rio-de-janeiro",
-        "actual": 112,
+        "actual": 117,
         "anterior": 5,
-        "delta_abs": 107,
-        "delta_pct": 2140.0
+        "delta_abs": 112,
+        "delta_pct": 2240.0
       },
       {
         "slug": "panama",
@@ -476,21 +476,14 @@
         "delta_pct": 100.0
       },
       {
-        "slug": "paris",
+        "slug": "kuala-lumpur",
         "actual": 2,
-        "anterior": 1,
-        "delta_abs": 1,
+        "anterior": 0,
+        "delta_abs": 2,
         "delta_pct": 100.0
       }
     ],
     "trending_down": [
-      {
-        "slug": "bariloche",
-        "actual": 0,
-        "anterior": 2,
-        "delta_abs": -2,
-        "delta_pct": -100.0
-      },
       {
         "slug": "cartagena",
         "actual": 0,
@@ -504,6 +497,13 @@
         "anterior": 3,
         "delta_abs": -2,
         "delta_pct": -66.7
+      },
+      {
+        "slug": "miami",
+        "actual": 2,
+        "anterior": 3,
+        "delta_abs": -1,
+        "delta_pct": -33.3
       }
     ]
   }
