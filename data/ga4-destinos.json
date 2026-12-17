@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:41:50.214512+00:00",
+  "generated_at": "2026-12-17T16:07:18.394873+00:00",
   "period_days": 90,
   "property_id": "528481749",
   "is_mock": false,
@@ -40,21 +40,21 @@
     },
     {
       "slug": "barcelona",
-      "pageviews": 61,
-      "avg_engagement_time_seconds": 3.5,
-      "engagement_rate": 0.712,
-      "score_pre_rotation": 0.278,
+      "pageviews": 64,
+      "avg_engagement_time_seconds": 3.4,
+      "engagement_rate": 0.677,
+      "score_pre_rotation": 0.28,
       "rotation_penalty": 0,
       "score": 0.43
     },
     {
       "slug": "roma",
-      "pageviews": 12,
-      "avg_engagement_time_seconds": 25.9,
-      "engagement_rate": 0.75,
-      "score_pre_rotation": 0.266,
+      "pageviews": 11,
+      "avg_engagement_time_seconds": 28.3,
+      "engagement_rate": 0.818,
+      "score_pre_rotation": 0.285,
       "rotation_penalty": 0,
-      "score": 0.42
+      "score": 0.43
     },
     {
       "slug": "ciudad-de-mexico",
@@ -73,15 +73,6 @@
       "score_pre_rotation": 0.232,
       "rotation_penalty": 0,
       "score": 0.38
-    },
-    {
-      "slug": "bariloche",
-      "pageviews": 8,
-      "avg_engagement_time_seconds": 26.6,
-      "engagement_rate": 0.5,
-      "score_pre_rotation": 0.221,
-      "rotation_penalty": 0,
-      "score": 0.37
     },
     {
       "slug": "lima",
@@ -120,6 +111,15 @@
       "score": 0.33
     },
     {
+      "slug": "bariloche",
+      "pageviews": 6,
+      "avg_engagement_time_seconds": 21.5,
+      "engagement_rate": 0.333,
+      "score_pre_rotation": 0.167,
+      "rotation_penalty": 0,
+      "score": 0.32
+    },
+    {
       "slug": "dubrovnik",
       "pageviews": 4,
       "avg_engagement_time_seconds": 21.8,
@@ -136,6 +136,15 @@
       "score_pre_rotation": 0.16,
       "rotation_penalty": 0,
       "score": 0.31
+    },
+    {
+      "slug": "punta-cana",
+      "pageviews": 4,
+      "avg_engagement_time_seconds": 21.2,
+      "engagement_rate": 0.25,
+      "score_pre_rotation": 0.148,
+      "rotation_penalty": 0,
+      "score": 0.3
     },
     {
       "slug": "amsterdam",
@@ -255,20 +264,20 @@
       "score": 0.21
     },
     {
-      "slug": "berlin",
-      "pageviews": 4,
-      "avg_engagement_time_seconds": 2.5,
-      "engagement_rate": 0.25,
-      "score_pre_rotation": 0.059,
-      "rotation_penalty": 0,
-      "score": 0.21
-    },
-    {
       "slug": "ushuaia",
       "pageviews": 9,
       "avg_engagement_time_seconds": 1.2,
       "engagement_rate": 0.111,
       "score_pre_rotation": 0.045,
+      "rotation_penalty": 0,
+      "score": 0.2
+    },
+    {
+      "slug": "berlin",
+      "pageviews": 6,
+      "avg_engagement_time_seconds": 2.0,
+      "engagement_rate": 0.167,
+      "score_pre_rotation": 0.05,
       "rotation_penalty": 0,
       "score": 0.2
     },
@@ -283,12 +292,12 @@
     },
     {
       "slug": "madrid",
-      "pageviews": 5,
+      "pageviews": 4,
       "avg_engagement_time_seconds": 0.0,
-      "engagement_rate": 0.2,
-      "score_pre_rotation": 0.043,
+      "engagement_rate": 0.25,
+      "score_pre_rotation": 0.048,
       "rotation_penalty": 0,
-      "score": 0.19
+      "score": 0.2
     },
     {
       "slug": "florencia",
@@ -323,24 +332,24 @@
     "sparkline_days": 30,
     "kpis": {
       "pageviews": {
-        "actual": 19302,
-        "anterior": 11027,
-        "delta_pct": 75.0
+        "actual": 19034,
+        "anterior": 11697,
+        "delta_pct": 62.7
       },
       "sessions": {
-        "actual": 8868,
-        "anterior": 7317,
-        "delta_pct": 21.2
+        "actual": 8665,
+        "anterior": 7782,
+        "delta_pct": 11.3
       },
       "avg_engagement_time": {
-        "actual": 6.3,
-        "anterior": 11.8,
-        "delta_pct": -46.8
+        "actual": 6.0,
+        "anterior": 11.6,
+        "delta_pct": -48.0
       },
       "engagement_rate": {
-        "actual": 0.494,
+        "actual": 0.483,
         "anterior": 0.447,
-        "delta_pct": 10.5
+        "delta_pct": 8.0
       },
       "conversions": {
         "actual": 1,
@@ -350,7 +359,6 @@
     },
     "sparkline": {
       "fechas": [
-        "2026-11-17",
         "2026-11-18",
         "2026-11-19",
         "2026-11-20",
@@ -379,10 +387,10 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "pageviews": [
-        94,
         207,
         179,
         375,
@@ -411,10 +419,10 @@
         4250,
         474,
         3643,
-        217
+        522,
+        276
       ],
       "sessions": [
-        82,
         68,
         143,
         279,
@@ -443,16 +451,17 @@
         1397,
         325,
         1004,
-        147
+        343,
+        209
       ]
     },
     "trending_up": [
       {
         "slug": "barcelona",
-        "actual": 56,
+        "actual": 59,
         "anterior": 1,
-        "delta_abs": 55,
-        "delta_pct": 5500.0
+        "delta_abs": 58,
+        "delta_pct": 5800.0
       },
       {
         "slug": "roma",
@@ -462,17 +471,10 @@
         "delta_pct": 300.0
       },
       {
-        "slug": "ciudad-de-mexico",
+        "slug": "kuala-lumpur",
         "actual": 2,
-        "anterior": 1,
-        "delta_abs": 1,
-        "delta_pct": 100.0
-      },
-      {
-        "slug": "santiago",
-        "actual": 2,
-        "anterior": 1,
-        "delta_abs": 1,
+        "anterior": 0,
+        "delta_abs": 2,
         "delta_pct": 100.0
       },
       {
@@ -481,11 +483,18 @@
         "anterior": 0,
         "delta_abs": 3,
         "delta_pct": 100.0
+      },
+      {
+        "slug": "ciudad-de-mexico",
+        "actual": 2,
+        "anterior": 1,
+        "delta_abs": 1,
+        "delta_pct": 100.0
       }
     ],
     "trending_down": [
       {
-        "slug": "londres",
+        "slug": "bangkok",
         "actual": 0,
         "anterior": 2,
         "delta_abs": -2,
@@ -499,7 +508,7 @@
         "delta_pct": -100.0
       },
       {
-        "slug": "paris",
+        "slug": "londres",
         "actual": 0,
         "anterior": 2,
         "delta_abs": -2,
