@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:13:34.547854+00:00",
+  "generated_at": "2026-12-20T15:27:58.298222+00:00",
   "period_days": 90,
   "property_id": "528481749",
   "is_mock": false,
@@ -13,19 +13,19 @@
   "destinos": [
     {
       "slug": "cancun",
-      "pageviews": 11,
-      "avg_engagement_time_seconds": 79.5,
-      "engagement_rate": 0.818,
-      "score_pre_rotation": 0.5,
+      "pageviews": 10,
+      "avg_engagement_time_seconds": 87.4,
+      "engagement_rate": 0.8,
+      "score_pre_rotation": 0.495,
       "rotation_penalty": 0,
       "score": 0.65
     },
     {
       "slug": "rio-de-janeiro",
-      "pageviews": 140,
-      "avg_engagement_time_seconds": 4.8,
-      "engagement_rate": 0.657,
-      "score_pre_rotation": 0.47,
+      "pageviews": 139,
+      "avg_engagement_time_seconds": 4.9,
+      "engagement_rate": 0.665,
+      "score_pre_rotation": 0.469,
       "rotation_penalty": 0,
       "score": 0.62
     },
@@ -34,25 +34,16 @@
       "pageviews": 6,
       "avg_engagement_time_seconds": 33.0,
       "engagement_rate": 1.0,
-      "score_pre_rotation": 0.31,
+      "score_pre_rotation": 0.297,
       "rotation_penalty": 0,
-      "score": 0.46
+      "score": 0.45
     },
     {
       "slug": "santiago",
       "pageviews": 6,
       "avg_engagement_time_seconds": 50.0,
       "engagement_rate": 0.5,
-      "score_pre_rotation": 0.31,
-      "rotation_penalty": 0,
-      "score": 0.46
-    },
-    {
-      "slug": "roma",
-      "pageviews": 10,
-      "avg_engagement_time_seconds": 30.4,
-      "engagement_rate": 0.9,
-      "score_pre_rotation": 0.294,
+      "score_pre_rotation": 0.29,
       "rotation_penalty": 0,
       "score": 0.44
     },
@@ -61,7 +52,16 @@
       "pageviews": 64,
       "avg_engagement_time_seconds": 3.4,
       "engagement_rate": 0.677,
-      "score_pre_rotation": 0.277,
+      "score_pre_rotation": 0.276,
+      "rotation_penalty": 0,
+      "score": 0.43
+    },
+    {
+      "slug": "roma",
+      "pageviews": 10,
+      "avg_engagement_time_seconds": 30.4,
+      "engagement_rate": 0.9,
+      "score_pre_rotation": 0.282,
       "rotation_penalty": 0,
       "score": 0.43
     },
@@ -70,61 +70,61 @@
       "pageviews": 4,
       "avg_engagement_time_seconds": 19.8,
       "engagement_rate": 1.0,
-      "score_pre_rotation": 0.247,
+      "score_pre_rotation": 0.239,
       "rotation_penalty": 0,
-      "score": 0.4
+      "score": 0.39
     },
     {
       "slug": "medellin",
       "pageviews": 3,
       "avg_engagement_time_seconds": 27.7,
       "engagement_rate": 0.667,
-      "score_pre_rotation": 0.229,
+      "score_pre_rotation": 0.219,
       "rotation_penalty": 0,
-      "score": 0.38
+      "score": 0.37
     },
     {
       "slug": "sao-paulo",
       "pageviews": 5,
       "avg_engagement_time_seconds": 27.4,
       "engagement_rate": 0.6,
-      "score_pre_rotation": 0.223,
+      "score_pre_rotation": 0.212,
       "rotation_penalty": 0,
-      "score": 0.37
+      "score": 0.36
     },
     {
       "slug": "lima",
       "pageviews": 5,
       "avg_engagement_time_seconds": 23.8,
       "engagement_rate": 0.6,
-      "score_pre_rotation": 0.207,
+      "score_pre_rotation": 0.198,
       "rotation_penalty": 0,
-      "score": 0.36
-    },
-    {
-      "slug": "miami",
-      "pageviews": 17,
-      "avg_engagement_time_seconds": 12.4,
-      "engagement_rate": 0.608,
-      "score_pre_rotation": 0.188,
-      "rotation_penalty": 0,
-      "score": 0.34
+      "score": 0.35
     },
     {
       "slug": "cartagena",
       "pageviews": 4,
       "avg_engagement_time_seconds": 24.0,
       "engagement_rate": 0.5,
-      "score_pre_rotation": 0.191,
+      "score_pre_rotation": 0.181,
       "rotation_penalty": 0,
-      "score": 0.34
+      "score": 0.33
+    },
+    {
+      "slug": "miami",
+      "pageviews": 17,
+      "avg_engagement_time_seconds": 11.9,
+      "engagement_rate": 0.554,
+      "score_pre_rotation": 0.174,
+      "rotation_penalty": 0,
+      "score": 0.32
     },
     {
       "slug": "hong-kong",
       "pageviews": 4,
       "avg_engagement_time_seconds": 11.8,
       "engagement_rate": 0.75,
-      "score_pre_rotation": 0.174,
+      "score_pre_rotation": 0.17,
       "rotation_penalty": 0,
       "score": 0.32
     },
@@ -133,52 +133,52 @@
       "pageviews": 6,
       "avg_engagement_time_seconds": 21.5,
       "engagement_rate": 0.333,
-      "score_pre_rotation": 0.16,
+      "score_pre_rotation": 0.151,
       "rotation_penalty": 0,
-      "score": 0.31
+      "score": 0.3
     },
     {
       "slug": "dubrovnik",
       "pageviews": 4,
       "avg_engagement_time_seconds": 21.8,
       "engagement_rate": 0.375,
-      "score_pre_rotation": 0.162,
+      "score_pre_rotation": 0.154,
       "rotation_penalty": 0,
-      "score": 0.31
+      "score": 0.3
     },
     {
       "slug": "edimburgo",
       "pageviews": 3,
       "avg_engagement_time_seconds": 21.7,
       "engagement_rate": 0.333,
-      "score_pre_rotation": 0.153,
+      "score_pre_rotation": 0.144,
       "rotation_penalty": 0,
-      "score": 0.3
+      "score": 0.29
+    },
+    {
+      "slug": "quito",
+      "pageviews": 4,
+      "avg_engagement_time_seconds": 14.5,
+      "engagement_rate": 0.5,
+      "score_pre_rotation": 0.143,
+      "rotation_penalty": 0,
+      "score": 0.29
     },
     {
       "slug": "amsterdam",
       "pageviews": 7,
       "avg_engagement_time_seconds": 14.0,
       "engagement_rate": 0.381,
-      "score_pre_rotation": 0.136,
+      "score_pre_rotation": 0.131,
       "rotation_penalty": 0,
-      "score": 0.29
+      "score": 0.28
     },
     {
       "slug": "punta-cana",
       "pageviews": 4,
       "avg_engagement_time_seconds": 21.2,
       "engagement_rate": 0.25,
-      "score_pre_rotation": 0.141,
-      "rotation_penalty": 0,
-      "score": 0.29
-    },
-    {
-      "slug": "nueva-york",
-      "pageviews": 5,
-      "avg_engagement_time_seconds": 8.6,
-      "engagement_rate": 0.5,
-      "score_pre_rotation": 0.125,
+      "score_pre_rotation": 0.132,
       "rotation_penalty": 0,
       "score": 0.28
     },
@@ -187,52 +187,61 @@
       "pageviews": 3,
       "avg_engagement_time_seconds": 5.7,
       "engagement_rate": 0.667,
-      "score_pre_rotation": 0.133,
+      "score_pre_rotation": 0.13,
       "rotation_penalty": 0,
       "score": 0.28
+    },
+    {
+      "slug": "nueva-york",
+      "pageviews": 5,
+      "avg_engagement_time_seconds": 8.6,
+      "engagement_rate": 0.5,
+      "score_pre_rotation": 0.122,
+      "rotation_penalty": 0,
+      "score": 0.27
     },
     {
       "slug": "atenas",
       "pageviews": 3,
       "avg_engagement_time_seconds": 1.7,
       "engagement_rate": 0.667,
-      "score_pre_rotation": 0.115,
+      "score_pre_rotation": 0.114,
       "rotation_penalty": 0,
-      "score": 0.27
+      "score": 0.26
     },
     {
       "slug": "bali",
       "pageviews": 11,
       "avg_engagement_time_seconds": 8.9,
       "engagement_rate": 0.26,
-      "score_pre_rotation": 0.106,
+      "score_pre_rotation": 0.102,
       "rotation_penalty": 0,
-      "score": 0.26
-    },
-    {
-      "slug": "la-habana",
-      "pageviews": 4,
-      "avg_engagement_time_seconds": 10.8,
-      "engagement_rate": 0.333,
-      "score_pre_rotation": 0.107,
-      "rotation_penalty": 0,
-      "score": 0.26
-    },
-    {
-      "slug": "los-angeles",
-      "pageviews": 3,
-      "avg_engagement_time_seconds": 11.7,
-      "engagement_rate": 0.333,
-      "score_pre_rotation": 0.109,
-      "rotation_penalty": 0,
-      "score": 0.26
+      "score": 0.25
     },
     {
       "slug": "ciudad-del-cabo",
       "pageviews": 6,
       "avg_engagement_time_seconds": 7.8,
       "engagement_rate": 0.333,
-      "score_pre_rotation": 0.099,
+      "score_pre_rotation": 0.096,
+      "rotation_penalty": 0,
+      "score": 0.25
+    },
+    {
+      "slug": "la-habana",
+      "pageviews": 4,
+      "avg_engagement_time_seconds": 10.8,
+      "engagement_rate": 0.333,
+      "score_pre_rotation": 0.103,
+      "rotation_penalty": 0,
+      "score": 0.25
+    },
+    {
+      "slug": "los-angeles",
+      "pageviews": 3,
+      "avg_engagement_time_seconds": 11.7,
+      "engagement_rate": 0.333,
+      "score_pre_rotation": 0.104,
       "rotation_penalty": 0,
       "score": 0.25
     },
@@ -241,7 +250,7 @@
       "pageviews": 3,
       "avg_engagement_time_seconds": 10.7,
       "engagement_rate": 0.333,
-      "score_pre_rotation": 0.105,
+      "score_pre_rotation": 0.1,
       "rotation_penalty": 0,
       "score": 0.25
     },
@@ -250,25 +259,16 @@
       "pageviews": 5,
       "avg_engagement_time_seconds": 3.4,
       "engagement_rate": 0.4,
-      "score_pre_rotation": 0.087,
+      "score_pre_rotation": 0.086,
       "rotation_penalty": 0,
       "score": 0.24
-    },
-    {
-      "slug": "quito",
-      "pageviews": 3,
-      "avg_engagement_time_seconds": 4.7,
-      "engagement_rate": 0.333,
-      "score_pre_rotation": 0.078,
-      "rotation_penalty": 0,
-      "score": 0.23
     },
     {
       "slug": "salta",
       "pageviews": 4,
       "avg_engagement_time_seconds": 5.8,
       "engagement_rate": 0.25,
-      "score_pre_rotation": 0.073,
+      "score_pre_rotation": 0.071,
       "rotation_penalty": 0,
       "score": 0.22
     },
@@ -277,7 +277,7 @@
       "pageviews": 5,
       "avg_engagement_time_seconds": 3.4,
       "engagement_rate": 0.2,
-      "score_pre_rotation": 0.057,
+      "score_pre_rotation": 0.056,
       "rotation_penalty": 0,
       "score": 0.21
     },
@@ -286,7 +286,7 @@
       "pageviews": 5,
       "avg_engagement_time_seconds": 3.2,
       "engagement_rate": 0.2,
-      "score_pre_rotation": 0.057,
+      "score_pre_rotation": 0.055,
       "rotation_penalty": 0,
       "score": 0.21
     },
@@ -295,7 +295,7 @@
       "pageviews": 4,
       "avg_engagement_time_seconds": 3.2,
       "engagement_rate": 0.25,
-      "score_pre_rotation": 0.062,
+      "score_pre_rotation": 0.06,
       "rotation_penalty": 0,
       "score": 0.21
     },
@@ -304,7 +304,7 @@
       "pageviews": 6,
       "avg_engagement_time_seconds": 2.0,
       "engagement_rate": 0.167,
-      "score_pre_rotation": 0.049,
+      "score_pre_rotation": 0.048,
       "rotation_penalty": 0,
       "score": 0.2
     },
@@ -313,7 +313,7 @@
       "pageviews": 5,
       "avg_engagement_time_seconds": 2.2,
       "engagement_rate": 0.2,
-      "score_pre_rotation": 0.052,
+      "score_pre_rotation": 0.051,
       "rotation_penalty": 0,
       "score": 0.2
     },
@@ -336,20 +336,11 @@
       "score": 0.19
     },
     {
-      "slug": "iguazu",
-      "pageviews": 3,
-      "avg_engagement_time_seconds": 2.3,
-      "engagement_rate": 0.0,
-      "score_pre_rotation": 0.018,
-      "rotation_penalty": 0,
-      "score": 0.17
-    },
-    {
       "slug": "florencia",
       "pageviews": 3,
       "avg_engagement_time_seconds": 3.7,
       "engagement_rate": 0.0,
-      "score_pre_rotation": 0.024,
+      "score_pre_rotation": 0.022,
       "rotation_penalty": 0,
       "score": 0.17
     },
@@ -358,7 +349,7 @@
       "pageviews": 3,
       "avg_engagement_time_seconds": 1.7,
       "engagement_rate": 0.0,
-      "score_pre_rotation": 0.015,
+      "score_pre_rotation": 0.014,
       "rotation_penalty": 0,
       "score": 0.16
     },
@@ -367,7 +358,7 @@
       "pageviews": 3,
       "avg_engagement_time_seconds": 0.7,
       "engagement_rate": 0.0,
-      "score_pre_rotation": 0.011,
+      "score_pre_rotation": 0.01,
       "rotation_penalty": 0,
       "score": 0.16
     }
@@ -377,24 +368,24 @@
     "sparkline_days": 30,
     "kpis": {
       "pageviews": {
-        "actual": 18380,
-        "anterior": 12290,
-        "delta_pct": 49.6
+        "actual": 18076,
+        "anterior": 12672,
+        "delta_pct": 42.6
       },
       "sessions": {
-        "actual": 8312,
-        "anterior": 8057,
-        "delta_pct": 3.2
+        "actual": 8330,
+        "anterior": 8126,
+        "delta_pct": 2.5
       },
       "avg_engagement_time": {
-        "actual": 6.0,
+        "actual": 5.8,
         "anterior": 10.5,
-        "delta_pct": -42.7
+        "delta_pct": -44.7
       },
       "engagement_rate": {
-        "actual": 0.482,
-        "anterior": 0.459,
-        "delta_pct": 5.0
+        "actual": 0.477,
+        "anterior": 0.468,
+        "delta_pct": 1.9
       },
       "conversions": {
         "actual": 1,
@@ -404,7 +395,6 @@
     },
     "sparkline": {
       "fechas": [
-        "2026-11-20",
         "2026-11-21",
         "2026-11-22",
         "2026-11-23",
@@ -433,10 +423,10 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "pageviews": [
-        375,
         726,
         770,
         1187,
@@ -465,10 +455,10 @@
         522,
         827,
         382,
-        107
+        802,
+        153
       ],
       "sessions": [
-        279,
         518,
         543,
         857,
@@ -497,7 +487,8 @@
         343,
         605,
         247,
-        76
+        579,
+        127
       ]
     },
     "trending_up": [
@@ -516,17 +507,10 @@
         "delta_pct": 300.0
       },
       {
-        "slug": "nueva-york",
-        "actual": 4,
-        "anterior": 0,
-        "delta_abs": 4,
-        "delta_pct": 100.0
-      },
-      {
-        "slug": "berlin",
-        "actual": 3,
-        "anterior": 0,
-        "delta_abs": 3,
+        "slug": "ciudad-de-mexico",
+        "actual": 2,
+        "anterior": 1,
+        "delta_abs": 1,
         "delta_pct": 100.0
       },
       {
@@ -535,9 +519,23 @@
         "anterior": 1,
         "delta_abs": 1,
         "delta_pct": 100.0
+      },
+      {
+        "slug": "sao-paulo",
+        "actual": 2,
+        "anterior": 0,
+        "delta_abs": 2,
+        "delta_pct": 100.0
       }
     ],
     "trending_down": [
+      {
+        "slug": "bangkok",
+        "actual": 0,
+        "anterior": 2,
+        "delta_abs": -2,
+        "delta_pct": -100.0
+      },
       {
         "slug": "paris",
         "actual": 0,
@@ -550,13 +548,6 @@
         "actual": 0,
         "anterior": 2,
         "delta_abs": -2,
-        "delta_pct": -100.0
-      },
-      {
-        "slug": "lima",
-        "actual": 0,
-        "anterior": 3,
-        "delta_abs": -3,
         "delta_pct": -100.0
       }
     ]
